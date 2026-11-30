@@ -104,3 +104,9 @@ rev-3.jpg  https://www.pexels.com/photo/notebooks-on-the-table-5717455/
 rev-4.jpg  https://www.pexels.com/photo/white-notebook-on-the-table-5717425/
 rev-5.jpg  https://www.pexels.com/photo/photo-of-planner-and-writing-materials-760714/
 rev-6.jpg  https://www.pexels.com/photo/woman-hand-with-marker-over-notepad-and-calendar-19915780/
+seg1-cal.jpg  https://www.pexels.com/photo/a-black-and-white-calendar-with-a-pen-on-top-28353121/
+seg1-ind.jpg  https://www.pexels.com/photo/an-industrial-machine-in-a-factory-5953723/
+seg1-board.jpg  https://www.pexels.com/photo/stock-exchange-board-210607/
+seg1-hourglass.jpg  https://www.pexels.com/photo/hourglass-on-brown-wooden-frame-1178683/
+seg1-coins.jpg  https://www.pexels.com/photo/stack-of-coins-in-front-of-a-porcelain-house-20376766/
+seg1-charts.jpg  https://www.pexels.com/photo/the-concept-of-trading-on-a-cryptocurrency-exchange-stock-market-chart-on-a-blue-background-share-dropdown-list-16902140/
