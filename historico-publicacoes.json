@@ -601,7 +601,19 @@
    ],
    "produto": "ebook",
    "status": "publicado"
+  },
+  {
+   "data": "2026-12-01",
+   "assunto": "Vale (VALE3): atualização de projeções (minério ~335 Mt 2026 / 325–340 Mt 2027; cobre ~380 kt → 385–405 kt 2027 → ~1.000 kt 2040; C1 ~US$ 23,5/t → ~US$ 20/t; investimento ~US$ 5,4 bi 2026)",
+   "modelo": "escuro",
+   "post_id": "18031017722698843",
+   "fontes": [
+    "Vale, Press Release/Fato Relevante 'atualização de projeções', CVM protocolo 1595275, 01/12/2026"
+   ],
+   "produto": "guia",
+   "status": "publicado",
+   "arte": "saida/2026-12-01-vale-projecoes"
   }
  ],
- "proximo_modelo": "escuro"
+ "proximo_modelo": "claro"
 }
