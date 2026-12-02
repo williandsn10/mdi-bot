@@ -1,6 +1,6 @@
-{"theme":"escuro","out":"saida/2026-12-01-vale-projecoes","slides":[
-{"text":["A **Vale** atualizou suas projeções até 2040.","","O que muda para quem acompanha a mineradora?"],"size":72,"arrow":true,"logo":"VALE3"},
-{"text":["**FATO:** em 01/12/2026, a Vale divulgou novas estimativas.","","Minério de ferro: **~335 Mt** em 2026 e **325–340 Mt** em 2027.","","Cobre: **~380 kt** em 2026 e **385–405 kt** em 2027, chegando a **~1.000 kt** em 2040.","","Custo C1 do minério: **~US$ 23,5/t** (2026) e **~US$ 20/t** de 2030 em diante."],"size":46,"arrow":true},
-{"text":["**FATO:** investimento total de **~US$ 5,4 bi** em 2026 e **US$ 5,3–5,7 bi** em 2027.","","Participação do minério no EBITDA: **~69%** (2026) e **~55%** (2040+). Cobre: **~26%** a **~35%**.","","**ANÁLISE:** as projeções indicam um mix de resultado mais diversificado no longo prazo.","","São estimativas da companhia, não garantia de desempenho."],"size":46,"arrow":true},
-{"text":["**Isso muda a tese de investimento?**","","Depende de a Vale entregar o que projetou e dos preços das commodities, que as próprias projeções tratam como premissas.","","Salve para acompanhar."],"size":52},
+{"theme":"claro","out":"saida/2026-12-02-pib-3t26","slides":[
+{"text":["O **PIB do Brasil recuou 0,4%** no 3º trimestre de 2026.","","O que está por trás do número?"],"size":72,"arrow":true},
+{"text":["**FATO:** em 02/12/2026, o IBGE divulgou o PIB do 3T26.","","Contra o 2º trimestre (ajuste sazonal): **−0,4%**.","","Contra o 3T25: **+1,1%**.","","Acumulado em 4 trimestres: **+2,0%**."],"size":50,"arrow":true},
+{"text":["**FATO:** pela ótica da produção, **Agropecuária +0,6%** e **Indústria +1,0%**; **Serviços −0,4%** (Comércio −1,3%).","","Pela ótica da demanda: consumo das famílias **−0,1%** e investimento (FBCF) **−0,7%**.","","**ANÁLISE:** o resultado negativo do trimestre veio de Serviços, enquanto Agropecuária e Indústria avançaram."],"size":46,"arrow":true},
+{"text":["**Isso muda a tese de investimento?**","","O PIB mostra o ritmo da economia, mas não define o resultado de cada empresa. Ainda não existem informações suficientes para determinar o impacto nas companhias.","","Salve para acompanhar."],"size":50},
 {"final":"guia"}]}
