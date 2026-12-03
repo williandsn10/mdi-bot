@@ -626,7 +626,19 @@
       "status": "publicado",
       "arte": "saida/2026-12-02-pib-3t26",
       "observacao": "Release do IBGE bloqueado por Cloudflare; números conferidos via API SIDRA."
+    },
+    {
+      "data": "2026-12-03",
+      "assunto": "Produção industrial out/2026 (IBGE PIM): −0,2% m/m (ajuste sazonal), −2,8% a/a, +0,1% no ano, −0,1% em 12 meses; ago −0,7%, set −0,9%",
+      "modelo": "escuro",
+      "post_id": "18103822199472296",
+      "fontes": [
+        "IBGE, PIM-PF (SIDRA tabela 8888), outubro/2026, divulgado em 03/12/2026"
+      ],
+      "produto": "guia",
+      "status": "publicado",
+      "arte": "saida/2026-12-03-producao-industrial-out26"
     }
   ],
-  "proximo_modelo": "escuro"
+  "proximo_modelo": "claro"
 }
