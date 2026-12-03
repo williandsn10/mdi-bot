@@ -1,6 +1,6 @@
-{"theme":"claro","out":"saida/2026-12-02-pib-3t26","slides":[
-{"text":["O **PIB do Brasil recuou 0,4%** no 3º trimestre de 2026.","","O que está por trás do número?"],"size":72,"arrow":true},
-{"text":["**FATO:** em 02/12/2026, o IBGE divulgou o PIB do 3T26.","","Contra o 2º trimestre (ajuste sazonal): **−0,4%**.","","Contra o 3T25: **+1,1%**.","","Acumulado em 4 trimestres: **+2,0%**."],"size":50,"arrow":true},
-{"text":["**FATO:** pela ótica da produção, **Agropecuária +0,6%** e **Indústria +1,0%**; **Serviços −0,4%** (Comércio −1,3%).","","Pela ótica da demanda: consumo das famílias **−0,1%** e investimento (FBCF) **−0,7%**.","","**ANÁLISE:** o resultado negativo do trimestre veio de Serviços, enquanto Agropecuária e Indústria avançaram."],"size":46,"arrow":true},
-{"text":["**Isso muda a tese de investimento?**","","O PIB mostra o ritmo da economia, mas não define o resultado de cada empresa. Ainda não existem informações suficientes para determinar o impacto nas companhias.","","Salve para acompanhar."],"size":50},
+{"theme":"escuro","out":"saida/2026-12-03-producao-industrial-out26","slides":[
+{"text":["A **produção industrial recuou 0,2%** em outubro de 2026.","","Terceira queda mensal seguida."],"size":72,"arrow":true},
+{"text":["**FATO:** em 03/12/2026, o IBGE divulgou a Pesquisa Industrial Mensal de outubro.","","Contra setembro (ajuste sazonal): **−0,2%**.","","Contra outubro de 2025: **−2,8%**.","","Acumulado no ano: **+0,1%**. Em 12 meses: **−0,1%**."],"size":48,"arrow":true},
+{"text":["**FATO:** a série mensal com ajuste sazonal mostra **−0,7% em agosto**, **−0,9% em setembro** e **−0,2% em outubro**.","","**ANÁLISE:** a indústria perdeu ritmo nos últimos três meses e o acumulado do ano já está perto de zero.","","O IBGE não informa, neste dado, o efeito sobre o resultado de cada empresa."],"size":46,"arrow":true},
+{"text":["**Isso muda a tese de investimento?**","","O dado mostra o ritmo da atividade industrial, mas não define o resultado de cada companhia. Ainda não existem informações suficientes para determinar o impacto.","","Salve para acompanhar."],"size":50},
 {"final":"guia"}]}
