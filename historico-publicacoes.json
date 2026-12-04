@@ -638,6 +638,21 @@
       "produto": "guia",
       "status": "publicado",
       "arte": "saida/2026-12-03-producao-industrial-out26"
+    },
+    {
+      "data": "2026-12-04",
+      "assunto": "Resumo da semana: dólar 5,5430→5,6934 (+2,71%), PIB 3T26 −0,4% t/t/+1,1% a/a, produção industrial out −0,2% m/m/−2,8% a/a, Vale projeções 2027; agenda: Petrobras 07/12, Copom 08-09/12, IPCA 11/12",
+      "modelo": "modelo2",
+      "rotina": "m2-sex",
+      "post_id": "18120033905521786",
+      "fontes": [
+        "BCB SGS série 1",
+        "IBGE PIB 3T26 e PIM out/2026",
+        "Vale projeções 01/12/2026"
+      ],
+      "produto": "guia",
+      "status": "publicado",
+      "arte": "saida/2026-12-04-resumo-da-semana"
     }
   ],
   "proximo_modelo": "claro"
