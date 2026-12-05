@@ -653,6 +653,18 @@
       "produto": "guia",
       "status": "publicado",
       "arte": "saida/2026-12-04-resumo-da-semana"
+    },
+    {
+      "data": "2026-12-05",
+      "assunto": "Educativo: mito x verdade sobre investir (ação não é cassino, começar com 1 ação, preço baixo ≠ barata, renda fixa tem risco, rentabilidade passada)",
+      "modelo": "modelo2",
+      "rotina": "m2-sab",
+      "post_id": "18132417862890513",
+      "fontes": [
+        "Conteúdo educativo original"
+      ],
+      "produto": "ebook",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "claro"
