@@ -1,8 +1,8 @@
-{"out":"saida/2026-12-04-resumo-da-semana","tag":"Mercado","fonte":"","slides":[
-{"size":64,"image":"assets/fotos/sex2-dolar.jpg","text":"Dólar, PIB, indústria e Vale: **4 fatos** que marcaram a semana no mercado"},
-{"size":52,"image":"assets/fotos/sex2-caderno.jpg","text":"**1. Dólar** fechou a semana em **R$ 5,6934** (04/12), contra R$ 5,5430 em 27/11: alta de **2,71%** no período."},
-{"size":50,"image":"assets/fotos/sex2-grafico.jpg","text":"**2. PIB do 3º tri/2026:** **−0,4%** sobre o 2º tri (ajuste sazonal) e **+1,1%** sobre o 3º tri de 2025. Divulgação do IBGE em 02/12."},
-{"size":50,"image":"assets/fotos/sex2-fabrica.jpg","text":"**3. Produção industrial de outubro:** **−0,2%** sobre setembro (ajuste sazonal) e **−2,8%** contra outubro de 2025. Dado do IBGE, 03/12."},
-{"size":48,"image":"assets/fotos/sex2-mina.jpg","text":"**4. Vale (VALE3)** atualizou projeções em 01/12: minério de ferro de **325–340 Mt em 2027** e cobre de **385–405 kt em 2027**. São projeções, não resultado."},
-{"size":48,"image":"assets/fotos/sex2-calend.jpg","text":"**Na próxima semana:** data-base dos dividendos extraordinários da Petrobras (**07/12**), decisão do **Copom (08 e 09/12)** e IPCA de novembro (**11/12**). Qual desses você mais acompanha?"},
-{"final":"guia"}]}
+{"out": "saida/2026-12-05-mitos-investir", "tag": "Educação", "fonte": "", "slides": [
+{"size": 64, "image": "assets/fotos/sab3-docs.jpg", "text": "Mito ou verdade? **5 ideias** sobre investir que confundem muita gente"},
+{"size": 50, "image": "assets/fotos/sab3-candle.jpg", "text": "**Mito 1: \"Ação é cassino.\"**\n\n**Verdade:** ação é uma fração de uma empresa. O preço oscila e há risco, mas o investidor se torna sócio de um negócio real."},
+{"size": 50, "image": "assets/fotos/sab3-cofrinho.jpg", "text": "**Mito 2: \"Preciso de muito dinheiro para começar.\"**\n\n**Verdade:** na B3 é possível comprar **a partir de 1 ação**, no mercado fracionário. Antes, vale ter reserva de emergência."},
+{"size": 50, "image": "assets/fotos/sab3-calc.jpg", "text": "**Mito 3: \"Ação com preço baixo é barata.\"**\n\n**Verdade:** o preço sozinho não diz nada. Importa o valor da empresa inteira e quanto ela lucra, não quantos reais custa cada ação."},
+{"size": 50, "image": "assets/fotos/sab3-lupa.jpg", "text": "**Mito 4: \"Renda fixa não tem risco.\"**\n\n**Verdade:** há risco de crédito do emissor, efeito da inflação e variação de preço se vender antes do vencimento. O risco só muda de tipo."},
+{"size": 48, "image": "assets/fotos/sab3-cidade.jpg", "text": "**Mito 5: \"O que rendeu bem no passado vai render de novo.\"**\n\n**Verdade:** rentabilidade passada **não garante** resultado futuro. Qual mito você já acreditou? Conta nos comentários."},
+{"final": "ebook"}]}
