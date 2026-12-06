@@ -122,3 +122,10 @@ sab3-calc.jpg  https://www.pexels.com/photo/a-person-holding-black-desk-calculat
 sab3-docs.jpg  https://www.pexels.com/photo/magnifying-glass-and-documents-6120217/
 sab3-cofrinho.jpg  https://www.pexels.com/photo/coins-and-a-piggy-bank-4056856/
 sab3-cidade.jpg  https://www.pexels.com/photo/magnifying-glass-on-brown-paper-5370914/
+dom4-orc.jpg  https://www.pexels.com/photo/monthly-budget-planning-7054399/
+dom4-pres.jpg  https://www.pexels.com/photo/christmas-presents-wrapped-in-paper-and-ribbon-5727922/
+dom4-cart.jpg  https://www.pexels.com/photo/brown-leather-wallet-and-us-dollar-banknote-915915/
+dom4-planta.jpg  https://www.pexels.com/photo/close-up-shot-of-a-jar-with-coins-9755390/
+dom4-lista.jpg  https://www.pexels.com/photo/hand-written-checklist-16791349/
+dom4-dez.jpg  https://www.pexels.com/photo/hello-december-calligraphy-636242/
+dom4-planner.jpg  https://www.pexels.com/photo/pens-and-a-planner-on-a-desk-12911169/
