@@ -665,6 +665,16 @@
       ],
       "produto": "ebook",
       "status": "publicado"
+    },
+    {
+      "data": "2026-12-06",
+      "assunto": "Planeje a semana: dinheiro extra de fim de ano em 5 passos (quadro geral, dívidas caras, reserva, destino de cada parte, decidir com calma)",
+      "modelo": "modelo2",
+      "rotina": "m2-dom",
+      "post_id": "18136400341801739",
+      "fontes": [],
+      "produto": "ebook",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "claro"
