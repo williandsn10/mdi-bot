@@ -129,3 +129,9 @@ dom4-planta.jpg  https://www.pexels.com/photo/close-up-shot-of-a-jar-with-coins-
 dom4-lista.jpg  https://www.pexels.com/photo/hand-written-checklist-16791349/
 dom4-dez.jpg  https://www.pexels.com/photo/hello-december-calligraphy-636242/
 dom4-planner.jpg  https://www.pexels.com/photo/pens-and-a-planner-on-a-desk-12911169/
+seg5-serv.jpg  https://www.pexels.com/photo/people-working-using-their-laptops-7698822/
+seg5-cal.jpg  https://www.pexels.com/photo/a-calendar-in-the-middle-of-a-workspace-7845321/
+seg5-ipca.jpg  https://www.pexels.com/photo/black-calculator-beside-coins-and-notebook-5466785/
+seg5-fim.jpg  https://www.pexels.com/photo/contemporary-skyscrapers-located-in-city-7245338/
+seg5-varejo.jpg  https://www.pexels.com/photo/hand-holding-shopping-bags-5650019/
+seg5-super.jpg  https://www.pexels.com/photo/financial-chart-display-with-market-trends-38905598/
