@@ -675,6 +675,21 @@
       "fontes": [],
       "produto": "ebook",
       "status": "publicado"
+    },
+    {
+      "data": "2026-12-07",
+      "assunto": "A semana no mercado: PMC (08/12), Copom 08-09/12 (Selic 13,75%) e Fed (08-09/12), PMS (10/12), IPCA nov (11/12; IPCA out 0,14%)",
+      "modelo": "modelo2",
+      "rotina": "m2-seg",
+      "post_id": "18349549189257354",
+      "fontes": [
+        "IBGE API de calendário de divulgações",
+        "Federal Reserve calendário FOMC 2026",
+        "BCB SGS (Selic meta 13,75%; IPCA out 0,14%)",
+        "Datas do Copom confirmadas só em fontes secundárias (site BCB inacessível)"
+      ],
+      "produto": "ebook",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "claro"
