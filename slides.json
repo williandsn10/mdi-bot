@@ -1,9 +1,7 @@
-{"out": "saida/2026-12-07-semana-no-mercado", "tag": "Mercado", "fonte": "", "slides": [
-{"size": 64, "image": "assets/fotos/seg5-cal.jpg", "text": "Última **Superquarta** do ano: o que está na **agenda** do investidor de **7 a 11 de dezembro**"},
-{"size": 50, "image": "assets/fotos/seg5-varejo.jpg", "text": "**Terça, 08/12:**\n\nO IBGE divulga a **Pesquisa Mensal de Comércio**, termômetro do varejo.\n\nO **Copom** e o **Fed** começam suas reuniões de política monetária."},
-{"size": 48, "image": "assets/fotos/seg5-super.jpg", "text": "**Quarta, 09/12: Superquarta.**\n\nSai a decisão do **Copom**. A Selic está hoje em **13,75% ao ano**.\n\nO **Fed**, banco central dos EUA, encerra a reunião no mesmo dia."},
-{"size": 50, "image": "assets/fotos/seg5-serv.jpg", "text": "**Quinta, 10/12:**\n\nO IBGE divulga a **Pesquisa Mensal de Serviços**, que acompanha o setor de serviços."},
-{"size": 48, "image": "assets/fotos/seg5-ipca.jpg", "text": "**Sexta, 11/12:**\n\nO IBGE divulga o **IPCA de novembro**.\n\nO IPCA de outubro foi de **0,14%** no mês."},
-{"size": 50, "image": "assets/fotos/seg5-fim.jpg", "text": "**O que levar daqui:** agenda não é previsão. As datas estão confirmadas, mas **os resultados ainda não são conhecidos**.\n\nQual desses eventos você mais acompanha? Conta nos comentários."},
-{"final": "ebook"}
+{"theme":"escuro","out":"saida/2026-12-09-weg-pamensky","slides":[
+{"text":["**WEG** vai comprar o controle da distribuidora que vende seus produtos no **Canadá**."],"size":72,"arrow":true},
+{"text":["**FATO:** em 08/12/2026, a WEG (WEGE3) anunciou acordo para comprar **51,0%** da V.J. Pamensky Canada.","","Preço: **CAD 120,2 milhões**, cerca de **R$ 481,0 milhões**.","","A empresa, fundada em 1977, faturou **CAD 185,5 milhões** no último exercício."],"size":48,"arrow":true},
+{"text":["**FATO:** a Pamensky já distribui produtos WEG no Canadá. A WEG poderá ampliar a participação no futuro, conforme o contrato.","","**ANÁLISE:** a compra aproxima a WEG do cliente final em um mercado que, segundo a empresa, tem forte atuação em mineração, óleo e gás e manufatura.","","O documento não informa o impacto nos resultados."],"size":46,"arrow":true},
+{"text":["A operação ainda depende de **condições precedentes usuais**, incluindo aprovações regulatórias.","","Isso muda a tese de investimento? Ainda não existem informações suficientes para determinar o impacto.","","Salve para acompanhar."],"size":50},
+{"final":"carteira"}
 ]}
