@@ -714,7 +714,20 @@
       "produto": "carteira",
       "status": "publicado",
       "arte": "saida/2026-12-09-weg-pamensky"
+    },
+    {
+      "data": "2026-12-10",
+      "assunto": "Cosan (CSAN3) vende 10,00% da Rumo (RAIL3) à COFCO por ~R$ 3,42 bi: 4,99% a R$ 18,00 (~R$ 1,67 bi, à vista) + 5,01% a R$ 18,79 (~R$ 1,75 bi, 66% CDI, sujeito ao CADE); recursos para reduzir dívida líquida; Cosan fica com 20,26%",
+      "modelo": "claro",
+      "post_id": "18106390922384991",
+      "fontes": [
+        "Cosan, Fato Relevante, CVM protocolo 1598410, 09/12/2026",
+        "Rumo, Fato Relevante, CVM protocolo 1598411, 09/12/2026"
+      ],
+      "produto": "carteira",
+      "status": "publicado",
+      "arte": "saida/2026-12-10-cosan-rumo-cofco"
     }
   ],
-  "proximo_modelo": "claro"
+  "proximo_modelo": "escuro"
 }
