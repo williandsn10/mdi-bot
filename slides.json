@@ -1,7 +1,10 @@
-{"theme":"claro","out":"saida/2026-12-10-cosan-rumo-cofco","slides":[
-{"text":["A **Cosan** vai vender **10%** da **Rumo** para a **COFCO** por cerca de **R$ 3,42 bilhões**."],"size":72,"arrow":true},
-{"text":["**FATO:** em 09/12/2026, a Cosan (CSAN3) divulgou Fato Relevante sobre a venda de 10,00% do capital da Rumo (RAIL3).","","1ª etapa: **4,99%** a **R$ 18,00** por ação, cerca de **R$ 1,67 bi**, à vista.","","2ª etapa: **5,01%** a **R$ 18,79** por ação, cerca de **R$ 1,75 bi**, corrigidos por 66% do CDI."],"size":46,"arrow":true},
-{"text":["**FATO:** a 2ª etapa depende de condições precedentes, como a aprovação do **CADE**. Os recursos serão alocados na **redução da dívida líquida** da Cosan.","","**FATO:** concluída a operação, a Cosan segue controladora da Rumo, com **20,26%** do capital.","","**ANÁLISE:** a venda reduz a participação da Cosan, mas mantém o controle, segundo o documento."],"size":46,"arrow":true},
-{"text":["O documento **não informa** o efeito nos resultados nem nas ações.","","Isso muda a tese de investimento? Ainda não existem informações suficientes para determinar o impacto.","","Salve para acompanhar."],"size":50},
-{"final":"carteira"}
+{"out":"saida/2026-12-11-resumo-da-semana","tag":"Mercado","fonte":"","slides":[
+{"size":60,"text":"**5 fatos** que mexeram com o investidor nesta semana","image":"assets/fotos/rs11-1.jpg"},
+{"size":50,"text":"**1. Copom:** na reunião de 8 e 9/12, a **Selic** seguiu em **13,75% ao ano**. A taxa está nesse nível desde 17/09/2026, quando saiu de 14,00%.","image":"assets/fotos/rs11-2.jpg"},
+{"size":50,"text":"**2. IPCA de novembro:** **0,36%** no mês (outubro: 0,14%). Em 12 meses: **4,82%**, acima do limite superior da meta (**4,5%**). No ano: **4,47%**.","image":"assets/fotos/rs11-3.jpg"},
+{"size":48,"text":"**3. Cosan (CSAN3):** venda de **10,00%** da Rumo (RAIL3) à COFCO por cerca de **R$ 3,42 bi**, em duas etapas. A 2ª depende de condições, como o **CADE**.","image":"assets/fotos/rs11-4.jpg"},
+{"size":48,"text":"**4. WEG (WEGE3):** acordo para comprar **51,0%** da V.J. Pamensky Canada por **CAD 120,2 mi** (cerca de R$ 481,0 mi). Sujeito a aprovações.","image":"assets/fotos/rs11-5.jpg"},
+{"size":48,"text":"**5. RD Saúde (RADL3):** guidance para 2027 de **340 a 360** aberturas brutas de farmácias. Para 2026, segue em **330 a 350**.","image":"assets/fotos/rs11-6.jpg"},
+{"size":52,"text":"**O que levar daqui:** juros, inflação e notícias de empresas contam histórias diferentes. **Qual desses fatos mais chamou a sua atenção?** Comente e salve.","image":"assets/fotos/rs11-7.jpg"},
+{"final":"guia"}
 ]}
