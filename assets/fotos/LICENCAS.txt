@@ -135,3 +135,10 @@ seg5-ipca.jpg  https://www.pexels.com/photo/black-calculator-beside-coins-and-no
 seg5-fim.jpg  https://www.pexels.com/photo/contemporary-skyscrapers-located-in-city-7245338/
 seg5-varejo.jpg  https://www.pexels.com/photo/hand-holding-shopping-bags-5650019/
 seg5-super.jpg  https://www.pexels.com/photo/financial-chart-display-with-market-trends-38905598/
+rs11-1.jpg  https://www.pexels.com/photo/numbers-on-monitor-534216/
+rs11-2.jpg  https://www.pexels.com/photo/calculator-on-top-of-the-coins-9822734/
+rs11-3.jpg  https://www.pexels.com/photo/vibrant-vegetable-market-with-fresh-produce-display-31979013/
+rs11-4.jpg  https://www.pexels.com/photo/train-on-railroad-in-countryside-5775357/
+rs11-5.jpg  https://www.pexels.com/photo/industrial-motor-on-wooden-surface-in-workshop-34194564/
+rs11-6.jpg  https://www.pexels.com/photo/pharmacist-looking-at-the-pill-bottles-standing-on-the-shelves-8657294/
+rs11-7.jpg  https://www.pexels.com/photo/calculator-red-pen-and-coins-on-notepad-7111496/
