@@ -142,3 +142,9 @@ rs11-4.jpg  https://www.pexels.com/photo/train-on-railroad-in-countryside-577535
 rs11-5.jpg  https://www.pexels.com/photo/industrial-motor-on-wooden-surface-in-workshop-34194564/
 rs11-6.jpg  https://www.pexels.com/photo/pharmacist-looking-at-the-pill-bottles-standing-on-the-shelves-8657294/
 rs11-7.jpg  https://www.pexels.com/photo/calculator-red-pen-and-coins-on-notepad-7111496/
+js1.jpg  https://www.pexels.com/photo/close-up-of-a-sprouting-seedling-in-soil-37271972/
+js2.jpg  https://www.pexels.com/photo/hourglass-8573370/
+js3.jpg  https://www.pexels.com/photo/calculator-and-notepad-placed-over-stack-of-paper-bills-4386373/
+js4.jpg  https://www.pexels.com/photo/back-view-of-person-walking-up-the-steps-to-a-building-14770683/
+js5.jpg  https://www.pexels.com/photo/baby-plants-growing-on-a-seedling-tray-7392772/
+js6.jpg  https://www.pexels.com/photo/person-putting-coin-in-a-piggy-bank-3833052/
