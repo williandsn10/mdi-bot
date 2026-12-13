@@ -148,3 +148,12 @@ js3.jpg  https://www.pexels.com/photo/calculator-and-notepad-placed-over-stack-o
 js4.jpg  https://www.pexels.com/photo/back-view-of-person-walking-up-the-steps-to-a-building-14770683/
 js5.jpg  https://www.pexels.com/photo/baby-plants-growing-on-a-seedling-tray-7392772/
 js6.jpg  https://www.pexels.com/photo/person-putting-coin-in-a-piggy-bank-3833052/
+pw1.jpg  https://www.pexels.com/photo/hand-writing-on-notebook-with-checklist-35719571/
+pw2.jpg  https://www.pexels.com/photo/contemplative-man-sitting-by-a-window-indoors-36567690/ (não usada)
+pw3.jpg  https://www.pexels.com/photo/compass-on-the-background-of-the-map-travel-concept-route-planning-find-your-direction-in-life-17184744/
+pw4.jpg  https://www.pexels.com/photo/dynamic-stock-market-data-display-41449998/
+pw5.jpg  https://www.pexels.com/photo/person-writing-a-to-do-list-4238511/
+pw6.jpg  https://www.pexels.com/photo/office-supplies-and-notebook-on-desk-6368842/ (não usada)
+pw7.jpg  https://www.pexels.com/photo/contemplative-man-gazing-out-urban-window-31428994/
+pw8.jpg  https://www.pexels.com/photo/silhouette-of-man-looking-at-the-city-18955879/
+pw9.jpg  https://www.pexels.com/photo/still-life-with-a-calendar-and-a-sandglass-14426300/
