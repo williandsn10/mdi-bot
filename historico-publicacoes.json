@@ -753,6 +753,16 @@
       ],
       "produto": "ebook",
       "status": "publicado"
+    },
+    {
+      "data": "2026-12-13",
+      "assunto": "Planeje a semana: 5 erros de comportamento do investidor (sem objetivo, empolgação, pânico, concentração, não revisar o plano)",
+      "modelo": "modelo2",
+      "rotina": "m2-dom",
+      "post_id": "18509688244101544",
+      "fontes": [],
+      "produto": "ebook",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "escuro"
