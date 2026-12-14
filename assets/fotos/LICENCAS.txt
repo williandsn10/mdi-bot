@@ -157,3 +157,9 @@ pw6.jpg  https://www.pexels.com/photo/office-supplies-and-notebook-on-desk-63688
 pw7.jpg  https://www.pexels.com/photo/contemplative-man-gazing-out-urban-window-31428994/
 pw8.jpg  https://www.pexels.com/photo/silhouette-of-man-looking-at-the-city-18955879/
 pw9.jpg  https://www.pexels.com/photo/still-life-with-a-calendar-and-a-sandglass-14426300/
+ag1010480.jpg  https://www.pexels.com/photo/round-black-analog-wall-clock-1010480/
+ag3828833.jpg  https://www.pexels.com/photo/desk-globe-3828833/
+ag8327633.jpg  https://www.pexels.com/photo/close-up-photo-of-a-wall-clock-8327633/
+ag10410073.jpg  https://www.pexels.com/photo/exterior-of-a-skyscraper-in-the-business-district-10410073/
+ag9648243.jpg  https://www.pexels.com/photo/a-pile-of-coins-9648243/
+ag41450034.jpg  https://www.pexels.com/photo/dynamic-stock-market-data-on-screen-display-41450034/
