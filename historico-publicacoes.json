@@ -763,6 +763,20 @@
       "fontes": [],
       "produto": "ebook",
       "status": "publicado"
+    },
+    {
+      "data": "2026-12-14",
+      "assunto": "A semana no mercado (14-18/12): Focus 14/12, ata do Copom 15/12, fluxo cambial 16/12, BCE e RPM 17/12, Setor Externo nov 18/12",
+      "modelo": "modelo2",
+      "rotina": "m2-seg",
+      "post_id": "18061751600806247",
+      "fontes": [
+        "Banco Central do Brasil",
+        "Banco Central Europeu",
+        "calendário econômico da semana"
+      ],
+      "produto": "ebook",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "escuro"
