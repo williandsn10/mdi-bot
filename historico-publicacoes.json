@@ -777,7 +777,19 @@
       ],
       "produto": "ebook",
       "status": "publicado"
+    },
+    {
+      "data": "2026-12-15",
+      "assunto": "Tenda (TEND3): guidance 2027 — vendas líquidas R$ 5.950–6.450 mi (Tenda) e R$ 350–450 mi (Alea); resultado líquido consolidado R$ 600–670 mi (sem SWAP); EBITDA e FCO Alea -R$ 50 a -30 mi",
+      "modelo": "escuro",
+      "post_id": "18151585165572345",
+      "fontes": [
+        "Construtora Tenda, Fato Relevante Projeções (Guidance) 2027, CVM protocolo 1600782, 15/12/2026"
+      ],
+      "produto": "guia",
+      "status": "publicado",
+      "arte": "saida/2026-12-15-tenda-guidance-2027"
     }
   ],
-  "proximo_modelo": "escuro"
+  "proximo_modelo": "claro"
 }

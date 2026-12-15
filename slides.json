@@ -1,8 +1,6 @@
-{"out": "saida/2026-12-14-semana-no-mercado", "tag": "Mercado", "fonte": "", "slides": [
-{"size": 62, "text": "**O que pode mexer com o investidor** de 14 a 18 de dezembro", "image": "assets/fotos/ag1010480.jpg"},
-{"size": 50, "text": "**Segunda (14):** Boletim Focus, do Banco Central, às **8h25**.\n\n**Terça (15):** Banco Central divulga a **ata do Copom** às **8h**. O Copom manteve a Selic em **13,75%** em 8 e 9/12.", "image": "assets/fotos/ag10410073.jpg"},
-{"size": 50, "text": "**Quarta (16):** fluxo cambial semanal do Banco Central, às **14h30**.\n\nMostra a entrada e a saída de dólares do país na semana.", "image": "assets/fotos/ag9648243.jpg"},
-{"size": 50, "text": "**Quinta (17):** o **Banco Central Europeu** anuncia sua decisão de política monetária. O **Relatório de Política Monetária** do Banco Central do Brasil também está previsto.", "image": "assets/fotos/ag41450034.jpg"},
-{"size": 50, "text": "**Sexta (18):** Banco Central divulga a Nota à Imprensa do **Setor Externo de novembro**, às **8h30**.\n\nTrata do balanço de pagamentos do país.", "image": "assets/fotos/ag3828833.jpg"},
-{"size": 50, "text": "**O que levar daqui:** a agenda ajuda a entender o contexto, mas **não diz como o mercado vai reagir**.\n\nQual dessas datas você mais acompanha?", "image": "assets/fotos/ag8327633.jpg"},
-{"final": "ebook"}]}
+{"theme": "escuro", "out": "saida/2026-12-15-tenda-guidance-2027", "slides": [
+{"text": ["A **Tenda (TEND3)** divulgou o guidance de 2027.", "", "Resultado líquido projetado: **R$ 600 a 670 milhões**."], "size": 70, "arrow": true},
+{"text": ["**FATO** (Fato Relevante, 15/12/2026):", "", "Vendas líquidas 2027: **R$ 5,95 a 6,45 bi** (Tenda) e **R$ 350 a 450 mi** (Alea).", "", "Resultado líquido consolidado: **R$ 600 a 670 mi**, sem incluir operações de SWAP."], "size": 48, "arrow": true},
+{"text": ["**FATO:** para a Alea, EBITDA e fluxo de caixa operacional projetados entre **-R$ 50 e -R$ 30 mi** (participação de 84,8%).", "", "As projeções **não consideram** novos impactos do fim da escala 6x1, da reforma tributária e de mudanças no Minha Casa Minha Vida.", "", "**ANÁLISE:** são faixas da administração, sujeitas a revisão."], "size": 46, "arrow": true},
+{"text": ["Isso muda a tese de investimento?", "", "O documento **não informa** as projeções de 2026 nem a comparação com elas. Sem essa base, **não dá para dizer** se 2027 é melhora ou piora.", "", "Salve para acompanhar."], "size": 50},
+{"final": "guia"}]}
