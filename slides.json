@@ -1,6 +1,6 @@
-{"theme": "escuro", "out": "saida/2026-12-15-tenda-guidance-2027", "slides": [
-{"text": ["A **Tenda (TEND3)** divulgou o guidance de 2027.", "", "Resultado líquido projetado: **R$ 600 a 670 milhões**."], "size": 70, "arrow": true},
-{"text": ["**FATO** (Fato Relevante, 15/12/2026):", "", "Vendas líquidas 2027: **R$ 5,95 a 6,45 bi** (Tenda) e **R$ 350 a 450 mi** (Alea).", "", "Resultado líquido consolidado: **R$ 600 a 670 mi**, sem incluir operações de SWAP."], "size": 48, "arrow": true},
-{"text": ["**FATO:** para a Alea, EBITDA e fluxo de caixa operacional projetados entre **-R$ 50 e -R$ 30 mi** (participação de 84,8%).", "", "As projeções **não consideram** novos impactos do fim da escala 6x1, da reforma tributária e de mudanças no Minha Casa Minha Vida.", "", "**ANÁLISE:** são faixas da administração, sujeitas a revisão."], "size": 46, "arrow": true},
-{"text": ["Isso muda a tese de investimento?", "", "O documento **não informa** as projeções de 2026 nem a comparação com elas. Sem essa base, **não dá para dizer** se 2027 é melhora ou piora.", "", "Salve para acompanhar."], "size": 50},
-{"final": "guia"}]}
+{"theme": "claro", "out": "saida/2026-12-16-santander-opa-permuta", "slides": [
+{"text": ["A oferta de troca do **Santander Brasil (SANB11)** por **BDRs** da matriz deu mais um passo.", "", "Veja o que já foi aprovado."], "size": 70, "arrow": true},
+{"text": ["**FATO** (Fato Relevante, 15/12/2026):", "", "A CVM registrou, em **14/12**, o Santander Espanha como emissor estrangeiro.", "", "Em **15/12**, a assembleia do Santander Espanha aprovou os aumentos de capital que darão lastro aos **BDRs**."], "size": 48, "arrow": true},
+{"text": ["**FATO:** a oferta de permuta troca ações e units do Santander Brasil por BDRs de ações do Santander Espanha.", "", "No Brasil, será por **leilão na B3**, sujeita a condições, como o registro da oferta e a eficácia do registro nos EUA.", "", "**ANÁLISE:** a oferta é **facultativa** e ainda não foi lançada."], "size": 46, "arrow": true},
+{"text": ["Isso muda a tese de investimento?", "", "Os documentos **não informam** o prazo do leilão. O edital definitivo ainda será divulgado.", "", "Quem quiser participar precisará de corretora habilitada.", "", "Salve para acompanhar."], "size": 48},
+{"final": "carteira"}]}

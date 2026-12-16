@@ -789,7 +789,19 @@
       "produto": "guia",
       "status": "publicado",
       "arte": "saida/2026-12-15-tenda-guidance-2027"
+    },
+    {
+      "data": "2026-12-16",
+      "assunto": "Santander Brasil (SANB11): CVM registra Santander Espanha como emissor estrangeiro (14/12) e assembleia aprova aumentos de capital p/ lastro dos BDRs (15/12) na OPA de permuta; oferta ainda não lançada",
+      "modelo": "claro",
+      "post_id": "18470031115191013",
+      "fontes": [
+        "Banco Santander (Brasil), Fato Relevante e Aviso aos Acionistas, CVM protocolos 1601007 e 1601006, 15/12/2026"
+      ],
+      "produto": "carteira",
+      "status": "publicado",
+      "arte": "saida/2026-12-16-santander-opa-permuta"
     }
   ],
-  "proximo_modelo": "claro"
+  "proximo_modelo": "escuro"
 }
