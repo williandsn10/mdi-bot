@@ -801,7 +801,20 @@
       "produto": "carteira",
       "status": "publicado",
       "arte": "saida/2026-12-16-santander-opa-permuta"
+    },
+    {
+      "data": "2026-12-17",
+      "assunto": "Raízen: aumento de capital homologado parcialmente (R$ 32,26 bi a R$ 0,50/Unit; R$ 28,72 bi conversão de dívida; R$ 3,5 bi Shell; capital social R$ 39,19 bi; Shell 13,3%); novas dívidas p/ credores; processo competitivo p/ novos acionistas na distribuição (17/12)",
+      "modelo": "escuro",
+      "post_id": "18100593107675225",
+      "fontes": [
+        "Raízen, Fato Relevante, CVM protocolo 1601475, 16/12/2026",
+        "Raízen, Comunicado ao Mercado, CVM protocolo 1601808, 17/12/2026"
+      ],
+      "produto": "guia",
+      "status": "publicado",
+      "arte": "saida/2026-12-17-raizen-aumento-capital-homologado"
     }
   ],
-  "proximo_modelo": "escuro"
+  "proximo_modelo": "claro"
 }

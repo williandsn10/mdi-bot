@@ -1,6 +1,7 @@
-{"theme": "claro", "out": "saida/2026-12-16-santander-opa-permuta", "slides": [
-{"text": ["A oferta de troca do **Santander Brasil (SANB11)** por **BDRs** da matriz deu mais um passo.", "", "Veja o que já foi aprovado."], "size": 70, "arrow": true},
-{"text": ["**FATO** (Fato Relevante, 15/12/2026):", "", "A CVM registrou, em **14/12**, o Santander Espanha como emissor estrangeiro.", "", "Em **15/12**, a assembleia do Santander Espanha aprovou os aumentos de capital que darão lastro aos **BDRs**."], "size": 48, "arrow": true},
-{"text": ["**FATO:** a oferta de permuta troca ações e units do Santander Brasil por BDRs de ações do Santander Espanha.", "", "No Brasil, será por **leilão na B3**, sujeita a condições, como o registro da oferta e a eficácia do registro nos EUA.", "", "**ANÁLISE:** a oferta é **facultativa** e ainda não foi lançada."], "size": 46, "arrow": true},
-{"text": ["Isso muda a tese de investimento?", "", "Os documentos **não informam** o prazo do leilão. O edital definitivo ainda será divulgado.", "", "Quem quiser participar precisará de corretora habilitada.", "", "Salve para acompanhar."], "size": 48},
-{"final": "carteira"}]}
+{"theme": "escuro", "out": "saida/2026-12-17-raizen-aumento-capital-homologado", "slides": [
+{"text": ["A **Raízen** converteu **R$ 28,7 bi** de dívida em ações.", "", "O aumento de capital foi homologado em **16/12/2026**."], "size": 70, "arrow": true},
+{"text": ["**FATO** (Fato Relevante, 16/12/2026):", "", "Aumento de capital homologado parcialmente: **R$ 32,26 bi**, a R$ 0,50 por Unit.", "", "• **R$ 28,72 bi** em conversão de dívida", "• **R$ 3,5 bi** em dinheiro da Shell", "• **R$ 39,4 mi** de demais acionistas"], "size": 46, "arrow": true},
+{"text": ["**FATO:** capital social de R$ 6,86 bi para **R$ 39,19 bi**; ações de 10,35 bi para **139,66 bi**.", "", "Shell e controladora somam **13,3%** do capital.", "", "Novas dívidas para credores do Plano: debêntures de até **R$ 10 bi** e **R$ 2,2 bi**, e CRA de até **R$ 1,6 bi**.", "", "Units começam a negociar em **18/12** (estimado)."], "size": 42, "arrow": true},
+{"text": ["**ANÁLISE:** parte da dívida virou capital, e novas dívidas foram emitidas aos credores. O efeito líquido no endividamento e na cotação não consta no documento.", "", "Ainda não existem informações suficientes para determinar o impacto.", "", "Isso muda a tese de investimento? Falta ver os planos de desinvestimento e de negócios para 2027, aprovados mas não detalhados.", "", "Salve para acompanhar."], "size": 42, "arrow": false},
+{"final": "guia"}
+]}
