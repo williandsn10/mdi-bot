@@ -1,7 +1,9 @@
-{"theme": "escuro", "out": "saida/2026-12-17-raizen-aumento-capital-homologado", "slides": [
-{"text": ["A **Raízen** converteu **R$ 28,7 bi** de dívida em ações.", "", "O aumento de capital foi homologado em **16/12/2026**."], "size": 70, "arrow": true},
-{"text": ["**FATO** (Fato Relevante, 16/12/2026):", "", "Aumento de capital homologado parcialmente: **R$ 32,26 bi**, a R$ 0,50 por Unit.", "", "• **R$ 28,72 bi** em conversão de dívida", "• **R$ 3,5 bi** em dinheiro da Shell", "• **R$ 39,4 mi** de demais acionistas"], "size": 46, "arrow": true},
-{"text": ["**FATO:** capital social de R$ 6,86 bi para **R$ 39,19 bi**; ações de 10,35 bi para **139,66 bi**.", "", "Shell e controladora somam **13,3%** do capital.", "", "Novas dívidas para credores do Plano: debêntures de até **R$ 10 bi** e **R$ 2,2 bi**, e CRA de até **R$ 1,6 bi**.", "", "Units começam a negociar em **18/12** (estimado)."], "size": 42, "arrow": true},
-{"text": ["**ANÁLISE:** parte da dívida virou capital, e novas dívidas foram emitidas aos credores. O efeito líquido no endividamento e na cotação não consta no documento.", "", "Ainda não existem informações suficientes para determinar o impacto.", "", "Isso muda a tese de investimento? Falta ver os planos de desinvestimento e de negócios para 2027, aprovados mas não detalhados.", "", "Salve para acompanhar."], "size": 42, "arrow": false},
+{"out": "saida/2026-12-18-resumo-da-semana", "tag": "Mercado", "fonte": "", "slides": [
+{"size": 62, "image": "assets/fotos/rx_monitor.jpg", "text": "**5 fatos** que mexeram com o mercado nesta semana (**14 a 18/12**)"},
+{"size": 54, "image": "assets/fotos/rx_dolar.jpg", "text": "**1. Dólar em queda.** De **R$ 5,7407** (11/12) para **R$ 5,6807** (18/12): **−1,05%** na semana."},
+{"size": 46, "image": "assets/fotos/rx_obra.jpg", "text": "**2. Tenda (TEND3)** divulgou o guidance de 2027. Vendas líquidas: **R$ 5.950–6.450 mi** (Tenda) e **R$ 350–450 mi** (Alea). Resultado líquido consolidado: **R$ 600–670 mi** (sem SWAP)."},
+{"size": 46, "image": "assets/fotos/rx_predio.jpg", "text": "**3. Santander Brasil (SANB11).** CVM registrou a Santander Espanha como emissor estrangeiro (**14/12**) e a assembleia aprovou aumentos de capital para lastro dos BDRs (**15/12**). A oferta de permuta **ainda não foi lançada**."},
+{"size": 46, "image": "assets/fotos/rx_campo.jpg", "text": "**4. Raízen:** aumento de capital homologado em **16/12**. **R$ 32,26 bi** a R$ 0,50 por Unit, sendo **R$ 28,72 bi** em conversão de dívida e **R$ 3,5 bi** da Shell."},
+{"size": 50, "image": "assets/fotos/rx_caderno.jpg", "text": "**5. Selic** segue em **13,75% ao ano.** Qual desses fatos você acompanhou de perto? **Conta nos comentários.** Salve para acompanhar."},
 {"final": "guia"}
 ]}

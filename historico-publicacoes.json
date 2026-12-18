@@ -814,6 +814,22 @@
       "produto": "guia",
       "status": "publicado",
       "arte": "saida/2026-12-17-raizen-aumento-capital-homologado"
+    },
+    {
+      "data": "2026-12-18",
+      "assunto": "Resumo da semana (14-18/12): dólar 5,7407→5,6807 (−1,05%); Tenda guidance 2027; Santander Brasil OPA de permuta (ainda não lançada); Raízen aumento de capital homologado; Selic 13,75%",
+      "modelo": "modelo2",
+      "rotina": "m2-sex",
+      "post_id": "17997002589068934",
+      "fontes": [
+        "Banco Central SGS séries 1 e 432",
+        "Tenda Fato Relevante CVM 15/12/2026",
+        "Santander Brasil Fato Relevante CVM 15/12/2026",
+        "Raízen Fatos Relevantes CVM 16 e 17/12/2026"
+      ],
+      "produto": "guia",
+      "status": "publicado",
+      "arte": "saida/2026-12-18-resumo-da-semana"
     }
   ],
   "proximo_modelo": "claro"
