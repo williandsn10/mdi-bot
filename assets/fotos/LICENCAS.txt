@@ -163,3 +163,9 @@ ag8327633.jpg  https://www.pexels.com/photo/close-up-photo-of-a-wall-clock-83276
 ag10410073.jpg  https://www.pexels.com/photo/exterior-of-a-skyscraper-in-the-business-district-10410073/
 ag9648243.jpg  https://www.pexels.com/photo/a-pile-of-coins-9648243/
 ag41450034.jpg  https://www.pexels.com/photo/dynamic-stock-market-data-on-screen-display-41450034/
+rx_monitor.jpg  https://www.pexels.com/photo/monitor-with-data-on-stock-exchange-on-screen-5831251/
+rx_obra.jpg  https://www.pexels.com/photo/construction-site-with-cranes-5505119/
+rx_campo.jpg  https://www.pexels.com/photo/scenic-view-of-agricultural-field-against-sky-during-sunset-325944/
+rx_dolar.jpg  https://www.pexels.com/photo/close-up-photo-of-dollar-bills-4386374/
+rx_predio.jpg  https://www.pexels.com/photo/low-angle-view-of-office-building-against-clear-sky-258160/
+rx_caderno.jpg  https://www.pexels.com/photo/wooden-table-with-coffee-and-notebook-with-pen-4195334/
