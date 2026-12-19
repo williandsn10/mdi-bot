@@ -169,3 +169,9 @@ rx_campo.jpg  https://www.pexels.com/photo/scenic-view-of-agricultural-field-aga
 rx_dolar.jpg  https://www.pexels.com/photo/close-up-photo-of-dollar-bills-4386374/
 rx_predio.jpg  https://www.pexels.com/photo/low-angle-view-of-office-building-against-clear-sky-258160/
 rx_caderno.jpg  https://www.pexels.com/photo/wooden-table-with-coffee-and-notebook-with-pen-4195334/
+pl_relat.jpg  https://www.pexels.com/photo/pl_relat-33175669/
+pl_tela.jpg  https://www.pexels.com/photo/pl_tela-41449931/
+pl_skyline.jpg  https://www.pexels.com/photo/pl_skyline-35720577/
+pl_etiqueta.jpg  https://www.pexels.com/photo/pl_etiqueta-7441481/
+pl_calc.jpg  https://www.pexels.com/photo/pl_calc-8296948/
+pl_lupa.jpg  https://www.pexels.com/photo/pl_lupa-8112194/
