@@ -830,6 +830,18 @@
       "produto": "guia",
       "status": "publicado",
       "arte": "saida/2026-12-18-resumo-da-semana"
+    },
+    {
+      "data": "2026-12-19",
+      "assunto": "Educativo: P/L (preço sobre lucro: definição, exemplo hipotético R$ 20 / R$ 2 = 10, P/L baixo ≠ barata, comparar com setor e outros indicadores)",
+      "modelo": "modelo2",
+      "rotina": "m2-sab",
+      "post_id": "18107244701568225",
+      "fontes": [
+        "Conteúdo educacional original (definição)"
+      ],
+      "produto": "guia",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "claro"
