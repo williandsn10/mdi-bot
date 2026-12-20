@@ -842,6 +842,16 @@
       ],
       "produto": "guia",
       "status": "publicado"
+    },
+    {
+      "data": "2026-12-20",
+      "assunto": "Planeje a semana: metas financeiras para 2027 em 5 passos (escrever com clareza, dividir em partes mensais, data de revisão, margem para imprevistos, compartilhar a meta)",
+      "modelo": "modelo2",
+      "rotina": "m2-dom",
+      "post_id": "18033426002866814",
+      "fontes": [],
+      "produto": "ebook",
+      "status": "publicado"
     }
   ],
   "proximo_modelo": "claro"
