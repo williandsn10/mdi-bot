@@ -175,3 +175,9 @@ pl_skyline.jpg  https://www.pexels.com/photo/pl_skyline-35720577/
 pl_etiqueta.jpg  https://www.pexels.com/photo/pl_etiqueta-7441481/
 pl_calc.jpg  https://www.pexels.com/photo/pl_calc-8296948/
 pl_lupa.jpg  https://www.pexels.com/photo/pl_lupa-8112194/
+mt_resol.jpg  https://www.pexels.com/photo/planner-beside-a-pen-5717409/
+mt_planner.jpg  https://www.pexels.com/photo/photo-of-planner-and-writing-materials-760720/
+mt_semana.jpg  https://www.pexels.com/photo/notebooks-on-a-desk-5124877/
+mt_moedas.jpg  https://www.pexels.com/photo/coins-inside-jar-585292/
+mt_mar.jpg  https://www.pexels.com/photo/breathtaking-sea-horizon-at-sunrise-31742154/
+mt_trilha.jpg  https://www.pexels.com/photo/a-person-hiking-up-a-mountain-trail-27776930/
