@@ -181,3 +181,9 @@ mt_semana.jpg  https://www.pexels.com/photo/notebooks-on-a-desk-5124877/
 mt_moedas.jpg  https://www.pexels.com/photo/coins-inside-jar-585292/
 mt_mar.jpg  https://www.pexels.com/photo/breathtaking-sea-horizon-at-sunrise-31742154/
 mt_trilha.jpg  https://www.pexels.com/photo/a-person-hiking-up-a-mountain-trail-27776930/
+sem21_35216924.jpg  https://www.pexels.com/photo/christmas-street-lights-in-urban-night-scene-35216924/
+sem21_17789396.jpg  https://www.pexels.com/photo/a-street-in-city-decorated-with-christmas-lights-17789396/
+sem21_6128822.jpg  https://www.pexels.com/photo/a-street-decorated-by-christmas-lights-6128822/
+sem21_34970399.jpg  https://www.pexels.com/photo/enchanting-berlin-christmas-lights-at-night-34970399/
+sem21_5185178.jpg  https://www.pexels.com/photo/close-up-of-a-wall-clock-5185178/
+sem21_36488453.jpg  https://www.pexels.com/photo/calculator-and-notebook-on-study-desk-36488453/
