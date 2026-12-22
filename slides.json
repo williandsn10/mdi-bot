@@ -1,9 +1,6 @@
-{"out": "saida/2026-12-20-metas-2027", "tag": "Educação", "fonte": "", "slides": [
-{"size": 62, "image": "assets/fotos/mt_resol.jpg", "text": "Sua meta financeira para **2027** é um **desejo** ou um **plano**?"},
-{"size": 52, "image": "assets/fotos/mt_planner.jpg", "text": "**1. Escreva a meta com clareza.** \"Juntar dinheiro\" é vago. \"Guardar um valor definido até uma data definida\" dá para **acompanhar**."},
-{"size": 52, "image": "assets/fotos/mt_moedas.jpg", "text": "**2. Divida em partes.** Uma meta grande vira um valor **por mês**. Pequeno e constante costuma ser mais fácil de **manter**."},
-{"size": 52, "image": "assets/fotos/mt_semana.jpg", "text": "**3. Escolha a data de revisão.** Marque no calendário um dia por mês para conferir: **cumpri o plano?**"},
-{"size": 52, "image": "assets/fotos/mt_trilha.jpg", "text": "**4. Antecipe os imprevistos.** Meta sem **margem** quebra no primeiro susto. Reserve espaço para o inesperado."},
-{"size": 54, "image": "assets/fotos/mt_mar.jpg", "text": "**5. Qual é a sua meta para 2027?** Escreva nos **comentários** e salve este post para revisar em janeiro."},
-{"final": "ebook"}
-]}
+{"theme":"claro","out":"saida/2026-12-22-petrobras-estrategia-comercial","slides":[
+{"text":["A **Petrobras** estendeu o prazo de apuração da sua estratégia de preços de **diesel e gasolina**."],"size":70,"arrow":true},
+{"text":["**FATO:** em 22/12/2026, a Diretoria aprovou, em caráter excepcional e temporário, estender o período de apuração de 2026 por até **seis meses**.","","Limite: **30 de junho de 2027**, com verificações mensais."],"size":50,"arrow":true},
+{"text":["**FATO:** a companhia cita o choque de preços no mercado internacional de petróleo em 2026 e riscos geopolíticos. Os fundamentos da estratégia, de 2023, seguem inalterados.","","**ANÁLISE:** o prazo maior muda a janela de comparação, mas o documento não informa o efeito sobre preços ou resultados."],"size":46,"arrow":true},
+{"text":["A apuração de **2027** segue inalterada, e o biênio **2026-2027** também será acompanhado.","","Isso muda a tese de investimento? Ainda não existem informações suficientes para determinar o impacto.","","Salve para acompanhar."],"size":48},
+{"final":"guia"}]}

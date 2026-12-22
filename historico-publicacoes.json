@@ -866,7 +866,19 @@
    ],
    "produto": "ebook",
    "status": "publicado"
+  },
+  {
+   "data": "2026-12-22",
+   "assunto": "Petrobras (PETR4): Diretoria estende por até 6 meses (até 30/06/2027) o período de apuração 2026 da Estratégia Comercial para Diesel e Gasolina; apuração 2027 inalterada",
+   "modelo": "claro",
+   "post_id": "18096495038233661",
+   "fontes": [
+    "Petrobras, Fato Relevante, CVM protocolo 1604024, 22/12/2026"
+   ],
+   "produto": "guia",
+   "status": "publicado",
+   "arte": "saida/2026-12-22-petrobras-estrategia-comercial"
   }
  ],
- "proximo_modelo": "claro"
+ "proximo_modelo": "escuro"
 }
