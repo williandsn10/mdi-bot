@@ -878,7 +878,19 @@
    "produto": "guia",
    "status": "publicado",
    "arte": "saida/2026-12-22-petrobras-estrategia-comercial"
+  },
+  {
+   "data": "2026-12-23",
+   "assunto": "IPCA-15 dez/2026: 0,67% (nov 0,22%); 12 meses 5,08% (nov 4,64%); alimentação e bebidas 1,34% no mês, 8,13% em 12 meses; tomate 16,52%",
+   "modelo": "escuro",
+   "post_id": "18431663275154031",
+   "fontes": [
+    "IBGE, IPCA-15 dezembro/2026 (SIDRA tab. 7062 e release), 23/12/2026"
+   ],
+   "produto": "ebook",
+   "status": "publicado",
+   "arte": "saida/2026-12-23-ipca15-dezembro"
   }
  ],
- "proximo_modelo": "escuro"
+ "proximo_modelo": "claro"
 }
