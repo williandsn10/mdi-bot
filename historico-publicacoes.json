@@ -903,6 +903,17 @@
       "status": "erro_token",
       "arte": "saida/2026-12-24-santander-opa-lancada",
       "obs": "Token Instagram expirado em 23/12/2026 (erro 190). Arte pronta e já no repo; reutilizar quando o token for renovado. Não publicado."
+    },
+    {
+      "data": "2026-12-25",
+      "assunto": "Resumo da semana (21-25/12) — não publicado",
+      "modelo": "modelo2",
+      "rotina": "m2-sex",
+      "post_id": null,
+      "fontes": [],
+      "produto": null,
+      "status": "erro_token",
+      "obs": "Token Instagram expirado em 23/12/2026 (erro 190 na validação). Não publicado; pesquisa não realizada pois a publicação é inviável."
     }
   ],
   "proximo_modelo": "claro"
